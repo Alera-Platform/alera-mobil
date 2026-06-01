@@ -143,12 +143,6 @@ mobile/
 - Emülatörde gerçek sensör verisi olmaz; emülatörün sensör simülasyon araçları kullanılabilir veya gerçek cihaz tercih edilmelidir.
 - Düşme testi için telefonu (güvenli şekilde, ör. yatağa) düşürmek gerçek `accelerometer` darbesi üretir.
 
-## Proje Yol Haritası
-
-- ✅ Faz 0-4: Backend
-- ✅ Faz 5: Web paneli
-- ✅ **Faz 6:** Mobil istemci (bu repo)
-- ⏭️ Faz 7: Dokümantasyon, Docker, e2e testler
 
 ## Lisans
 
